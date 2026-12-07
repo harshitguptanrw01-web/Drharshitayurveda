@@ -7,26 +7,18 @@ layout: null
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}">
-<title>Dr. Harshit Gupta | Ayurvedic Physician & Personalized Ayurveda Consultation | Delhi NCR</title>
-<meta name="description" content="Dr. Harshit Gupta, BAMS and Junior Resident with 3 years of clinical and academic experience, provides personalized Ayurvedic consultation, lifestyle guidance and preventive healthcare online across Delhi NCR.">
+<title>Dr. Harshit Gupta | BAMS, MD (Ayurveda - Kriya Sharir) | Ayurvedic Physician & Researcher</title>
+<meta name="description" content="Dr. Harshit Gupta, BAMS, MD (Ayurveda - Kriya Sharir), Ex-AIIA New Delhi. Individualized Ayurvedic consultation, preventive healthcare, clinical research, and evidence-backed formulations at NityaVaidya.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="author" content="Dr. Harshit Gupta">
 <meta name="theme-color" content="#0a0a0a">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dr. Harshit Gupta | Ayurvedic Physician & Personalized Ayurveda Consultation">
-<meta property="og:description" content="Personalized Ayurvedic consultation, lifestyle guidance, preventive healthcare and research experience. Online consultations across Delhi NCR.">
+<meta property="og:title" content="Dr. Harshit Gupta | BAMS, MD (Ayurveda - Kriya Sharir)">
+<meta property="og:description" content="Ayurvedic Physician & Researcher (Ex-AIIA, New Delhi). Individualized Ayurvedic care, lifestyle physiology, and classical formulations.">
 <meta property="og:url" content="https://harshitguptanrw01-web.github.io/Drharshitayurveda/">
 <meta property="og:image" content="assets/profile.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Dr. Harshit Gupta Ayurveda",
-  "alternateName": "Dr. Harshit Gupta",
-  "url": "https://harshitguptanrw01-web.github.io/Drharshitayurveda/"
-}
-</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
@@ -95,6 +87,13 @@ button,input,textarea{font:inherit}
 .card h3{font-size:1.25rem;margin-bottom:10px}
 .card p{font-size:.92rem;color:var(--muted)}
 
+.formulation-section{background:#0d0d0d;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.formulation-box{margin-top:35px;background:var(--surface);border:1px solid #3a3118;border-radius:16px;padding:36px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.formulation-pillars{display:grid;gap:14px}
+.pillar{padding:16px 18px;background:#0e0e0e;border:1px solid var(--line);border-radius:10px}
+.pillar strong{display:block;color:var(--gold);font-size:.92rem;margin-bottom:4px}
+.pillar span{font-size:.85rem;color:var(--muted)}
+
 .audience{background:#0f0f0f}
 .audience-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:35px}
 .audience-item{padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
@@ -119,27 +118,14 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:10p
 summary{cursor:pointer;font-weight:700}
 details p{color:var(--muted);margin-top:12px}
 
-.vlogs{background:#0f0f0f}
-.vlog-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:35px 0 22px;flex-wrap:wrap}
-.vlog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.vlog-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.vlog-thumb{aspect-ratio:16/9;background:#090909;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.vlog-thumb img{width:100%;height:100%;object-fit:cover}
-.vlog-placeholder{color:#666;font-size:2rem}
-.vlog-body{padding:20px}
-.vlog-body h3{font-size:1.05rem;margin-bottom:7px}
-.vlog-body p{font-size:.85rem;color:var(--muted)}
-.vlog-meta{font-size:.7rem;color:var(--gold);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
-.vlog-actions{display:flex;gap:8px;margin-top:15px;flex-wrap:wrap}
-.vlog-actions .btn{font-size:.76rem;padding:9px 13px}
-
-.manager{display:none;margin-top:25px;padding:25px;background:#101010;border:1px solid #3b3b3b;border-radius:14px}
-.manager.open{display:block}
-.manager-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.manager input,.manager textarea{width:100%;background:#090909;color:#fff;border:1px solid #333;border-radius:8px;padding:11px}
-.manager textarea{min-height:90px;resize:vertical}
-.full{grid-column:1/-1}
-.manager-note{font-size:.75rem;color:#777;margin-top:12px}
+.article-section{background:#0f0f0f}
+.article-grid{display:grid;grid-template-columns:1fr 320px;gap:38px;align-items:start}
+.article-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:30px}
+.article-card h3{font-size:1.15rem;margin-bottom:9px}
+.article-card p{color:var(--muted);font-size:.86rem}
+.article-meta{color:var(--gold);font-size:.7rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+.article-list{display:grid;gap:18px}
+.article-link{display:inline-flex;margin-top:12px;color:var(--gold);font-weight:800;font-size:.82rem}
 
 .contact{background:#101010;text-align:center}
 .contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
@@ -150,11 +136,10 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
 .footer-links a:hover{color:var(--gold)}
 
 @media(max-width:900px){
-.hero-grid,.about-grid,.research-grid,.local-grid{grid-template-columns:1fr}
+.hero-grid,.about-grid,.research-grid,.local-grid,.formulation-box,.article-grid{grid-template-columns:1fr}
 .hero-photo img{margin:auto;max-width:380px}
 .cards{grid-template-columns:1fr 1fr}
 .audience-grid{grid-template-columns:1fr 1fr}
-.vlog-grid{grid-template-columns:1fr 1fr}
 .trust-grid{grid-template-columns:1fr 1fr}
 .trust-item:nth-child(2){border-right:0}
 }
@@ -164,22 +149,10 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
 .menu-btn{display:block}
 .hero{padding-top:110px}
 .hero h1{letter-spacing:-1px}
-.cards,.audience-grid,.vlog-grid,.manager-grid{grid-template-columns:1fr}
-.full{grid-column:auto}
+.cards,.audience-grid{grid-template-columns:1fr}
 .trust-grid{grid-template-columns:1fr 1fr}
 .section{padding:75px 0}
 }
-
-.article-section{background:#0f0f0f}
-.article-grid{display:grid;grid-template-columns:1fr 320px;gap:38px;align-items:start}
-.article-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:30px}
-.article-card h3{font-size:1.15rem;margin-bottom:9px}
-.article-card p{color:var(--muted);font-size:.86rem}
-.article-meta{color:var(--gold);font-size:.7rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
-.article-list{display:grid;gap:18px}
-.article-link{display:inline-flex;margin-top:12px;color:var(--gold);font-weight:800;font-size:.82rem}
-@media(max-width:900px){.article-grid{grid-template-columns:1fr}}
-
 </style>
 </head>
 
@@ -192,8 +165,9 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
     <div class="nav-links" id="navLinks">
       <a href="#about">About</a>
       <a href="#consultation">Consultation</a>
-      <a href="#research">Research</a><a href="#articles">Articles</a>
-      <a href="#vlogs">Vlogs</a>
+      <a href="#formulations">Formulations</a>
+      <a href="#research">Research</a>
+      <a href="#articles">Articles</a>
       <a href="#contact">Contact</a>
     </div>
   </div>
@@ -204,26 +178,26 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <span class="eyebrow">Ayurvedic Physician • Research Experience</span>
+      <span class="eyebrow">Ayurvedic Physician • MD (Kriya Sharir) • Researcher</span>
       <h1>Personalized Ayurveda for Better Health & Wellbeing</h1>
-      <h2>Ayurvedic Physician & Junior Resident</h2>
+      <h2>BAMS, MD Ayurveda (Ayurvedic Physiology) • Ex-AIIA, New Delhi</h2>
       <p>
-        Individualized Ayurvedic consultation, lifestyle guidance and preventive healthcare
-        based on your health concerns, constitution, daily routine and personal goals.
+        Individualized Ayurvedic consultation, preventive lifestyle guidance, and research-informed
+        daily formulations grounded in classical Ayurvedic physiology and contemporary health science.
       </p>
       <div class="hero-actions">
         <a class="btn" href="https://www.practo.com/delhi/doctor/harshit-gupta-1-ayurveda" target="_blank" rel="noopener">Book Consultation on Practo</a>
-        <a class="btn secondary" href="#about">Know More About Me</a>
+        <a class="btn secondary" href="#formulations">Explore Formulation Philosophy</a>
       </div>
       <div class="credential-line">
-        <strong>BAMS</strong> • MD Ayurveda (Ayurvedic Physiology) • Junior Resident, 3 years • All India Institute of Ayurveda, New Delhi
+        <strong>BAMS</strong> • <strong>MD Ayurveda (Kriya Sharir)</strong> • Clinical & Research Experience • All India Institute of Ayurveda, New Delhi
       </div>
     </div>
     <div class="hero-photo">
-      <img src="assets/profile.png" alt="Dr. Harshit Gupta, BAMS Ayurvedic Physician and Junior Resident" loading="eager">
+      <img src="assets/profile.png" alt="Dr. Harshit Gupta, BAMS, MD Ayurvedic Physician" loading="eager">
       <div class="photo-badge">
-        <strong>Personalized Care</strong>
-        <span>Ayurvedic assessment • Lifestyle guidance • Preventive health</span>
+        <strong>Kriya Sharir Approach</strong>
+        <span>Ayurvedic Physiology • Preventive Health • Daily Wellness</span>
       </div>
     </div>
   </div>
@@ -231,10 +205,10 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
 
 <section class="trust">
   <div class="container trust-grid">
-    <div class="trust-item"><strong>BAMS + MD Ayurveda</strong><span>Ayurvedic Physician</span></div>
-    <div class="trust-item"><strong>3 Years</strong><span>Junior Resident Experience</span></div>
-    <div class="trust-item"><strong>Research</strong><span>Academic & Clinical Exposure</span></div>
-    <div class="trust-item"><strong>AIIA</strong><span>New Delhi</span></div>
+    <div class="trust-item"><strong>BAMS, MD</strong><span>Ayurveda (Kriya Sharir)</span></div>
+    <div class="trust-item"><strong>Ex-AIIA</strong><span>All India Institute of Ayurveda</span></div>
+    <div class="trust-item"><strong>Published</strong><span>Clinical & Dietary Research</span></div>
+    <div class="trust-item"><strong>NityaVaidya</strong><span>Formulation & Wellness Initiative</span></div>
   </div>
 </section>
 
@@ -242,26 +216,26 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
   <div class="container about-grid">
     <div class="about-photo">
       <img src="assets/ayurvedic-practitioner-emblem.png"
-           alt="Illustration representing personalized Ayurvedic practitioner and patient care"
+           alt="Illustration representing Ayurvedic practitioner and patient care"
            loading="lazy">
     </div>
     <div>
       <span class="eyebrow">About Dr. Harshit Gupta</span>
-      <h2>Personalized care, grounded in Ayurveda</h2>
+      <h2>Individualized care, grounded in Ayurvedic physiology</h2>
       <p class="text">
-        I am a BAMS-qualified Ayurvedic physician with MD Ayurveda (Ayurvedic Physiology) and three years of Junior Resident experience,
-        with clinical, academic and research exposure in Ayurveda. My academic work has developed a
-        particular interest in Ayurvedic physiology, preventive healthcare, lifestyle assessment and
-        the relationship between nutrition, physical fitness and health.
+        I am a BAMS-qualified Ayurvedic physician with an MD in Ayurveda (Kriya Sharir / Ayurvedic Physiology)
+        from the All India Institute of Ayurveda (AIIA), New Delhi. My clinical and academic background centers
+        on understanding how digestion (Agni), metabolism, stress recovery, nutrition, and daily routines
+        shape long-term physiological resilience.
       </p>
       <p class="text">
-        In consultation, I focus on understanding the individual rather than applying a one-size-fits-all
-        approach. Your concerns, constitution, lifestyle, diet, routine and health goals are considered
-        together to develop practical, individualized Ayurvedic guidance.
+        Rather than relying on generic symptom suppression, my approach evaluates individual constitution
+        (Prakriti), current physiological imbalances, and sustainable lifestyle habits to build practical,
+        reproducible health protocols.
       </p>
       <p class="highlight">
-        The aim is not simply to discuss a symptom, but to understand the person and the factors that
-        influence health over time.
+        True preventive healthcare bridges classical Samhita principles with measurable daily habits
+        and standardized, trustworthy formulations.
       </p>
       <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
         <a href="#contact" class="btn">Connect / Consult</a>
@@ -273,29 +247,70 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
 
 <section id="consultation" class="section">
   <div class="container">
-    <span class="eyebrow">What I Can Help With</span>
-    <h2>Personalized Ayurvedic Consultation</h2>
+    <span class="eyebrow">Clinical Practice</span>
+    <h2>One-on-One Ayurvedic Consultation</h2>
     <p class="lead">
-      Consultation is centered on individualized assessment and practical health guidance.
-      It is intended for people looking for a structured Ayurvedic perspective on their health and lifestyle.
+      Consultation is centered on individualized assessment and practical health guidance
+      for people looking for a structured Ayurvedic perspective on their health and lifestyle.
     </p>
 
     <div class="cards">
       <article class="card">
         <div class="icon">◈</div>
         <h3>General Ayurvedic Consultation</h3>
-        <p>Individualized Ayurvedic assessment and guidance based on your current concerns, constitution, lifestyle and health goals.</p>
+        <p>Individualized Ayurvedic assessment and guidance based on your current concerns, constitution, digestion, and health goals.</p>
       </article>
       <article class="card">
         <div class="icon">◌</div>
         <h3>Lifestyle & Preventive Health</h3>
-        <p>Practical guidance around daily routine, nutrition, activity, sleep and sustainable lifestyle habits for long-term wellbeing.</p>
+        <p>Practical guidance around daily routine (Dinacharya), nutrition, activity, sleep quality, and sustainable habits for long-term wellbeing.</p>
       </article>
       <article class="card">
         <div class="icon">⌁</div>
-        <h3>Personalized Health Assessment</h3>
-        <p>A structured look at individual health patterns and relevant lifestyle factors to support more informed, personalized recommendations.</p>
+        <h3>Metabolic & Recovery Physiology</h3>
+        <p>Structured Kriya Sharir-based evaluation of energy levels, gut function, stress adaptation, and physical recovery.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<section id="formulations" class="section formulation-section">
+  <div class="container">
+    <span class="eyebrow">NityaVaidya • Formulation & Quality Philosophy</span>
+    <h2>Daily preventive Ayurveda, backed by clinical discipline</h2>
+    <p class="lead">
+      Alongside clinical consultation, my work with <strong>NityaVaidya</strong> focuses on translating classical
+      Ayurvedic concepts into clean, standardized daily wellness formulations without unnecessary additives.
+    </p>
+    <div class="formulation-box">
+      <div>
+        <h3 style="font-size:1.5rem;margin-bottom:14px">Why NityaVaidya?</h3>
+        <p class="text">
+          Most wellness products rely on marketing claims rather than physiological rationale. Every formulation
+          guided under NityaVaidya is evaluated from a <strong>Kriya Sharir</strong> perspective—prioritizing
+          bioavailability (Deepana-Pachana synergy), standardized herbal extracts, and consistent daily usability
+          (Nitya Sevaniya principles).
+        </p>
+        <p class="text" style="margin-bottom:22px">
+          For practitioners, clinics, or wellness inquiries regarding NityaVaidya formulations, reach out directly
+          via email or LinkedIn.
+        </p>
+        <a class="btn" href="#contact">Inquire / Connect</a>
+      </div>
+      <div class="formulation-pillars">
+        <div class="pillar">
+          <strong>1. Classical Samhita Grounding</strong>
+          <span>Formulations rooted in established Ayurvedic textual references and physiological logic.</span>
+        </div>
+        <div class="pillar">
+          <strong>2. GMP-Certified & Batch Verified</strong>
+          <span>Manufactured in AYUSH GMP-compliant facilities with standardized extract specifications.</span>
+        </div>
+        <div class="pillar">
+          <strong>3. Built for Daily Consistency</strong>
+          <span>Designed around sustainable 30-to-90-day preventive routines rather than temporary fixes.</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -304,12 +319,12 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
   <div class="container">
     <span class="eyebrow">Who May Find This Useful</span>
     <h2>Health is individual</h2>
-    <p class="lead">A personalized approach may be useful for people who want structured guidance rather than generic health advice.</p>
+    <p class="lead">A structured, physiology-led approach may be useful for people who want clarity rather than generic health advice.</p>
     <div class="audience-grid">
-      <div class="audience-item"><strong>Health-conscious individuals</strong><span>Looking to understand and improve everyday health habits.</span></div>
-      <div class="audience-item"><strong>Busy professionals</strong><span>Seeking practical lifestyle and preventive health guidance.</span></div>
-      <div class="audience-item"><strong>Fitness-oriented individuals</strong><span>Interested in the relationship between lifestyle, nutrition and physical wellbeing.</span></div>
-      <div class="audience-item"><strong>People seeking Ayurvedic care</strong><span>Looking for an individualized Ayurvedic perspective on their health concerns.</span></div>
+      <div class="audience-item"><strong>Health-conscious individuals</strong><span>Looking to understand and improve everyday digestion, sleep, and habits.</span></div>
+      <div class="audience-item"><strong>Busy professionals</strong><span>Seeking practical stress recovery and preventive health routines.</span></div>
+      <div class="audience-item"><strong>Fitness-oriented individuals</strong><span>Interested in the relationship between nutrition, stamina, and physical recovery.</span></div>
+      <div class="audience-item"><strong>Practitioners & clinics</strong><span>Looking to connect regarding evidence-informed Ayurvedic formulations.</span></div>
     </div>
   </div>
 </section>
@@ -320,26 +335,26 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
       <img src="assets/research.png" alt="Dr. Harshit Gupta presenting academic research" loading="lazy">
     </div>
     <div>
-      <span class="eyebrow">Research Experience</span>
+      <span class="eyebrow">Academic & Research Background</span>
       <h2>Research-informed thinking in Ayurveda</h2>
       <p class="text">
-        My academic and research experience has involved exploring Ayurvedic concepts through
-        structured scientific inquiry, with interests spanning Ayurvedic physiology, physical fitness,
-        nutrition, preventive health and lifestyle-related outcomes.
+        My postgraduate research at AIIA, New Delhi involved exploring Ayurvedic physiological concepts
+        through structured clinical inquiry, spanning physical strength (Bala), exercise physiology (Vyayama),
+        nutrition, and lifestyle-related health outcomes.
       </p>
       <p class="text">
-        This experience has strengthened my approach to evaluating health questions, interpreting
-        scientific literature and connecting classical Ayurvedic concepts with contemporary health science.
+        This background shapes how I interpret clinical literature, evaluate herbal ingredients, and connect
+        classical Ayurvedic principles with modern physiological markers.
       </p>
       <ul class="research-list">
-        <li>Ayurvedic Physiology and Kriya Sharir</li>
-        <li>Physical fitness and health-related outcomes</li>
-        <li>Ayurvedic nutrition and strength-promoting dietary concepts</li>
-        <li>Preventive healthcare and lifestyle assessment</li>
+        <li>Ayurvedic Physiology (Kriya Sharir) & Agni Assessment</li>
+        <li>Physical Fitness, Vyayama & Strength-Promoting (Balya) Concepts</li>
+        <li>Ayurvedic Nutrition, Digestion & Metabolic Resilience</li>
+        <li>Preventive Healthcare & Lifestyle Assessment</li>
       </ul>
       <div class="publication">
-        <strong>Published Research</strong>
-        <p class="text" style="margin:0">Research work on Ayurvedic strength-promoting dietary concepts and their relationship with contemporary nutritional and physiological perspectives.</p>
+        <strong>Published Scholarly Work</strong>
+        <p class="text" style="margin:0">Peer-reviewed research on Ayurvedic strength-promoting dietary concepts and their relationship with contemporary nutritional and physiological perspectives.</p>
         <p style="margin-top:8px;color:#777;font-size:.8rem">Published scholarly work • 2025</p>
       </div>
     </div>
@@ -350,20 +365,20 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
   <div class="container local-grid">
     <div>
       <span class="eyebrow">Online Consultation</span>
-      <h2>Ayurvedic Consultation Across Delhi NCR</h2>
+      <h2>Ayurvedic Consultation Across Haryana, Delhi NCR & India</h2>
       <p class="text">
-        Online consultation is available for individuals in Gurugram, Delhi, Faridabad, Noida,
-        Ghaziabad and other locations across the Delhi NCR region.
+        Online consultations are available for individuals across Delhi NCR, Haryana, and other locations
+        across India through Practo.
       </p>
       <div class="location-pills">
-        <span class="pill">Gurugram</span><span class="pill">Delhi</span><span class="pill">Faridabad</span>
-        <span class="pill">Noida</span><span class="pill">Ghaziabad</span><span class="pill">Delhi NCR</span>
+        <span class="pill">Delhi NCR</span><span class="pill">Haryana</span><span class="pill">Gurugram</span>
+        <span class="pill">Noida</span><span class="pill">Faridabad</span><span class="pill">Pan-India Online</span>
       </div>
     </div>
     <div>
-      <span class="eyebrow">Consultation</span>
+      <span class="eyebrow">Appointments</span>
       <h2>Start with a conversation about your health</h2>
-      <p class="text">For appointment availability and consultation booking, use the Practo profile.</p>
+      <p class="text">For appointment availability and online consultation booking, use the verified Practo profile.</p>
       <a class="btn" href="https://www.practo.com/delhi/doctor/harshit-gupta-1-ayurveda" target="_blank" rel="noopener">Book on Practo</a>
     </div>
   </div>
@@ -374,20 +389,19 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
     <span class="eyebrow">Frequently Asked Questions</span>
     <h2>Common Questions</h2>
     <div class="faq-list">
-      <details><summary>Do you provide online Ayurvedic consultations?</summary><p>Yes. Online consultations are available through the Practo profile for individuals across Delhi NCR and other locations.</p></details>
-      <details><summary>What does a personalized Ayurvedic consultation involve?</summary><p>The consultation considers your health concerns, constitution, lifestyle, diet, routine and relevant personal goals to develop individualized guidance.</p></details>
-      <details><summary>What is Ayurvedic Physiology?</summary><p>Ayurvedic Physiology, traditionally studied as Kriya Sharir, concerns the functional principles of the human body described in Ayurveda and their relationship to health and wellbeing.</p></details>
-      <details><summary>Is this only for people with a specific illness?</summary><p>No. Consultation may also be relevant for people seeking preventive health guidance, lifestyle assessment and individualized wellbeing strategies.</p></details>
+      <details><summary>Do you provide online Ayurvedic consultations?</summary><p>Yes. Online consultations are available through the verified Practo profile for individuals across Delhi NCR, Haryana, and across India.</p></details>
+      <details><summary>What is Ayurvedic Physiology (Kriya Sharir)?</summary><p>Kriya Sharir is the specialized branch of Ayurveda that studies the functional principles of the human body—such as Dosha, Dhatu, Mala, Agni, and Bala—and how they maintain homeostasis and health.</p></details>
+      <details><summary>What does an Ayurvedic consultation involve?</summary><p>The consultation evaluates your health concerns, constitution (Prakriti), digestion, sleep, daily routine, and personal goals to develop practical, individualized guidance.</p></details>
+      <details><summary>Is this only for people with a specific illness?</summary><p>No. Consultation is equally relevant for individuals seeking preventive health guidance, metabolic and digestive optimization, and sustainable daily routines.</p></details>
     </div>
   </div>
 </section>
 
-
 <section id="articles" class="section article-section">
   <div class="container">
-    <span class="eyebrow">Articles</span>
+    <span class="eyebrow">Articles & Clinical Notes</span>
     <h2>Ayurveda, Health & Practical Guidance</h2>
-    <p class="lead">Practical, research-informed articles exploring common health concerns, Ayurvedic concepts, lifestyle, nutrition and personalized care.</p>
+    <p class="lead">Practical, research-informed articles exploring common health concerns, Ayurvedic physiology, lifestyle, nutrition, and preventive care.</p>
     <div class="article-grid" style="margin-top:35px">
       <div class="article-list">
         {% assign latest_posts = site.posts | limit: 6 %}
@@ -402,62 +416,28 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
           {% endfor %}
         {% else %}
           <article class="article-card">
-            <div class="article-meta">Coming soon</div>
-            <h3>Articles will appear here automatically</h3>
-            <p>Each new article added to the Jekyll posts folder will automatically appear in this section.</p>
+            <div class="article-meta">Clinical & Preventive Ayurveda</div>
+            <h3>Research-informed health guides</h3>
+            <p>Explore articles on metabolic flexibility, sleep physiology, stress recovery, digestion, and Ayurvedic nutrition.</p>
           </article>
         {% endif %}
       </div>
       <aside class="article-card">
         <div class="article-meta">Content focus</div>
         <h3>Clinical, practical & academic Ayurveda</h3>
-        <p>Common health topics, preventive health, lifestyle, nutrition, Ayurvedic physiology and selected research topics.</p>
+        <p>Digestive physiology, sleep and stress recovery, exercise nutrition, Ayurvedic physiology (Kriya Sharir), and preventive care.</p>
         <a class="article-link" href="#contact">Connect →</a>
       </aside>
     </div>
   </div>
 </section>
 
-<section id="vlogs" class="section vlogs">
-  <div class="container">
-    <div class="vlog-toolbar">
-      <div>
-        <span class="eyebrow">Videos & Vlogs</span>
-        <h2>Ideas, experiences & conversations</h2>
-        <p class="lead">A personal space for discussions on Ayurveda, health, research, clinical learning and everyday observations.</p>
-      </div>
-      <button class="btn secondary" onclick="toggleManager()">＋ Add Vlog</button>
-    </div>
-
-    <div class="manager" id="vlogManager">
-      <h3 style="margin-bottom:14px">Vlog Manager</h3>
-      <div class="manager-grid">
-        <input id="vTitle" placeholder="Vlog title">
-        <input id="vDate" type="date">
-        <input id="vUrl" placeholder="YouTube URL (recommended)">
-        <input id="vThumb" placeholder="Thumbnail image URL (optional)">
-        <textarea id="vDesc" class="full" placeholder="Short description"></textarea>
-        <div class="full">
-          <button class="btn" onclick="addVlog()">Add Vlog</button>
-          <button class="btn secondary" onclick="exportVlogs()">Export Vlogs JSON</button>
-        </div>
-      </div>
-      <p class="manager-note">
-        This manager stores additions in this browser using localStorage. GitHub Pages is static, so it cannot
-        permanently publish new content for every visitor without a backend/CMS. Use the export function to keep a backup.
-      </p>
-    </div>
-
-    <div class="vlog-grid" id="vlogGrid"></div>
-  </div>
-</section>
-
 <section id="contact" class="section contact">
   <div class="container">
     <span class="eyebrow">Connect</span>
-    <h2>Find out more about my work</h2>
+    <h2>Clinical Consultation & Professional Inquiries</h2>
     <p class="lead" style="margin:auto">
-      For consultation, use Practo. For professional background and academic updates, connect through LinkedIn.
+      For online consultations, book via Practo. For academic collaborations, clinical discussions, or NityaVaidya formulation inquiries, connect via email or LinkedIn.
     </p>
     <p class="email">Email: <a href="mailto:nityagrains@gmail.com">nityagrains@gmail.com</a></p>
     <div class="contact-links">
@@ -472,11 +452,11 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
 
 <footer>
   <div class="container">
-    <p><strong style="color:#ddd">Dr. Harshit Gupta (BAMS)</strong></p>
-    <p>Ayurvedic Physician • MD Ayurveda • Junior Resident • Research Experience</p>
-    <p>All India Institute of Ayurveda, New Delhi</p>
+    <p><strong style="color:#ddd">Dr. Harshit Gupta (BAMS, MD Ayurveda)</strong></p>
+    <p>Ayurvedic Physician • Kriya Sharir • Clinical & Formulation Research</p>
+    <p>All India Institute of Ayurveda (AIIA), New Delhi</p>
     <div class="footer-links">
-      <a href="#about">About</a><a href="#consultation">Consultation</a><a href="#research">Research</a><a href="#vlogs">Vlogs</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#consultation">Consultation</a><a href="#formulations">Formulations</a><a href="#research">Research</a><a href="#articles">Articles</a><a href="#contact">Contact</a>
     </div>
     <p>© <span id="year"></span> Dr. Harshit Gupta. All rights reserved.</p>
   </div>
@@ -485,101 +465,38 @@ footer{padding:45px 0;background:#070707;border-top:1px solid var(--line);color:
 <script>
 function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
 document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
-function toggleManager(){document.getElementById('vlogManager').classList.toggle('open')}
-
-const STORAGE_KEY='harshitAyurvedaVlogs';
-const initialVlogs=[];
-
-function loadVlogs(){
-  const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');
-  return Array.isArray(saved)?saved:initialVlogs;
-}
-function saveVlogs(vlogs){localStorage.setItem(STORAGE_KEY,JSON.stringify(vlogs))}
-function youtubeEmbed(url){
-  try{
-    const u=new URL(url);
-    let id='';
-    if(u.hostname.includes('youtu.be')) id=u.pathname.slice(1);
-    if(u.hostname.includes('youtube.com')) id=u.searchParams.get('v') || (u.pathname.split('/').pop());
-    return id ? 'https://www.youtube.com/embed/'+id : '';
-  }catch(e){return ''}
-}
-function renderVlogs(){
-  const grid=document.getElementById('vlogGrid');
-  const vlogs=loadVlogs();
-  if(!vlogs.length){
-    grid.innerHTML='<div class="card" style="grid-column:1/-1"><h3>Your first vlog can appear here</h3><p>Add a vlog using the “＋ Add Vlog” button. For Google indexing, publish each important vlog on its own permanent page or connect the site to a CMS/backend later.</p></div>';
-    return;
-  }
-  grid.innerHTML=vlogs.map((v,i)=>{
-    const embed=youtubeEmbed(v.url||'');
-    const thumb=v.thumb || (embed ? embed.replace('/embed/','/vi/').replace(/\/?$/,'/hqdefault.jpg') : '');
-    return `<article class="vlog-card">
-      <div class="vlog-thumb">${thumb?`<img src="${escapeHtml(thumb)}" alt="${escapeHtml(v.title)}" loading="lazy">`:'<div class="vlog-placeholder">▶</div>'}</div>
-      <div class="vlog-body">
-        <div class="vlog-meta">${escapeHtml(v.date||'Video')}</div>
-        <h3>${escapeHtml(v.title)}</h3>
-        <p>${escapeHtml(v.desc||'')}</p>
-        <div class="vlog-actions">
-          ${embed?`<a class="btn" href="${escapeHtml(v.url)}" target="_blank" rel="noopener">Watch Video</a>`:''}
-          <button class="btn secondary" onclick="deleteVlog(${i})">Remove</button>
-        </div>
-      </div>
-    </article>`;
-  }).join('');
-}
-function escapeHtml(s){
-  return String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]));
-}
-function addVlog(){
-  const title=document.getElementById('vTitle').value.trim();
-  if(!title){alert('Please enter a vlog title.');return}
-  const vlogs=loadVlogs();
-  vlogs.unshift({
-    title,
-    date:document.getElementById('vDate').value || new Date().toISOString().slice(0,10),
-    url:document.getElementById('vUrl').value.trim(),
-    thumb:document.getElementById('vThumb').value.trim(),
-    desc:document.getElementById('vDesc').value.trim()
-  });
-  saveVlogs(vlogs);
-  ['vTitle','vDate','vUrl','vThumb','vDesc'].forEach(id=>document.getElementById(id).value='');
-  renderVlogs();
-}
-function deleteVlog(i){
-  if(!confirm('Remove this vlog from this browser?')) return;
-  const vlogs=loadVlogs(); vlogs.splice(i,1); saveVlogs(vlogs); renderVlogs();
-}
-function exportVlogs(){
-  const blob=new Blob([JSON.stringify(loadVlogs(),null,2)],{type:'application/json'});
-  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='vlogs.json';a.click();URL.revokeObjectURL(a.href);
-}
 document.getElementById('year').textContent=new Date().getFullYear();
-renderVlogs();
 </script>
 
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"Person",
-  "name":"Dr. Harshit Gupta",
-  "jobTitle":"Ayurvedic Physician, MD Ayurveda",
-  "description":"BAMS-qualified Ayurvedic physician with MD Ayurveda (Ayurvedic Physiology) and three years of clinical, academic and research experience.",
-  "email":"mailto:nityagrains@gmail.com",
-  "url":"https://harshitguptanrw01-web.github.io/Drharshitayurveda/",
-  "sameAs":[
-    "https://www.practo.com/delhi/doctor/harshit-gupta-1-ayurveda",
-    "https://in.linkedin.com/in/dr-harshit-gupta-536158147"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Dr. Harshit Gupta",
+      "honorificPrefix": "Dr.",
+      "honorificSuffix": "BAMS, MD (Ayurveda)",
+      "jobTitle": "Ayurvedic Physician & Researcher",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "All India Institute of Ayurveda, New Delhi"
+      },
+      "knowsAbout": ["Ayurveda", "Kriya Sharir", "Ayurvedic Physiology", "Preventive Healthcare", "Ayurvedic Formulations"],
+      "description": "BAMS-qualified Ayurvedic physician with MD Ayurveda (Kriya Sharir) from All India Institute of Ayurveda, New Delhi.",
+      "email": "mailto:nityagrains@gmail.com",
+      "url": "https://harshitguptanrw01-web.github.io/Drharshitayurveda/",
+      "sameAs": [
+        "https://www.practo.com/delhi/doctor/harshit-gupta-1-ayurveda",
+        "https://in.linkedin.com/in/dr-harshit-gupta-536158147"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "name": "Dr. Harshit Gupta | Ayurvedic Physician & NityaVaidya",
+      "url": "https://harshitguptanrw01-web.github.io/Drharshitayurveda/"
+    }
   ]
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"WebSite",
-  "name":"Dr. Harshit Gupta Ayurveda",
-  "url":"https://harshitguptanrw01-web.github.io/Drharshitayurveda/"
 }
 </script>
 
